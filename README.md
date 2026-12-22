@@ -1,5 +1,18 @@
 # Stock Portfolio Tracker
 
+## Project Structure
+
+```text
+CodeAlpha_StockPortfolioTracker/
+│
+├── stock_tracker.py       # Main Python application
+├── portfolio.csv          # Saved portfolio data
+├── requirements.txt       # Required Python libraries
+├── README.md              # Project documentation
+└── .gitignore             # Ignored files
+```
+
+
 ## About the Project
 A Python-based Stock Portfolio Tracker that fetches the latest available stock prices using the Twelve Data API and calculates total investment.
 
