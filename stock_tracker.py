@@ -4,7 +4,7 @@ import csv
 import os
 from datetime import datetime
 
-API_KEY = "e736f5e534054a9ab24d9b8d61c35c55"
+API_KEY = "YOUR_API_KEY"
 
 API_URL = "https://api.twelvedata.com/price"
 
